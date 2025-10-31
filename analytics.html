@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA Analytics Projects</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">NBA x Data</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="analytics.html" class="active">Analytics</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2 class="page-title">NBA Analytics Ideas</h2>
+    <p>
+      This page is about how I’d actually structure an NBA data project. A lot of people jump
+      straight into building a model, but the real question is: what decision are we informing?
+      Front offices care about things like “should we pay this player?” or “does this lineup
+      actually work?” So a good basketball analytics project has to connect the metric to a
+      basketball choice. Below are a few directions I like — these could be done in Python,
+      D3, or inside a BI tool if you have the right data source.
+    </p>
+    <p>
+      First, I’d pull play-by-play or tracking-style data and create possession-level records.
+      Then I’d standardize lineups and filter out garbage time. From there, I’d create features
+      like offensive rating, defensive rating, net rating, pace, and even shot quality if that’s
+      available. Once the features are stable, you can start comparing players not just on
+      box score stats but on how lineups perform with them on the floor. That’s how you find
+      “wins-above-boxscore” type players — guys who move the needle without huge counting stats.
+    </p>
+
+    <h3>Projects I Want to Build</h3>
+    <ul>
+      <li><strong>Lineup Efficiency Tracker:</strong> rank 5-man units by net rating & minutes.</li>
+      <li><strong>Shooting Variance Report:</strong> show which teams are overperforming expected eFG.</li>
+      <li><strong>Contract Value Analyzer:</strong> compare player impact to salary cap hit.</li>
+      <li><strong>Tempo vs. Turnovers Dashboard:</strong> how fast can a team play before it gets sloppy?</li>
+    </ul>
+
+    <div class="inline-image">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Basketball.png" alt="Basketball graphic">
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Jairaj — NBA & Data</p>
+  </footer>
+</body>
+</html>
